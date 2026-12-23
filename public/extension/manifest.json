@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "CineVerse",
+  "version": "2.0.0",
+  "description": "Compare movie ticket prices across all Indian cities on BookMyShow, District, PVR INOX, Cinepolis, Miraj, SPI & single screens with live fee, GST, card/UPI offers, and weekly trend graphs.",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "*://*.bookmyshow.com/*",
+    "*://*.district.in/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "CineVerse — All-India Movie Price Comparator",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.bookmyshow.com/*",
+        "*://*.district.in/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}

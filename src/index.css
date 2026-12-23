@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "SF Pro Display", "Segoe UI", system-ui, sans-serif;
+  --font-sans: "DM Sans", "SF Pro Display", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "SF Mono", "JetBrains Mono", ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --canvas: #0a0b0f;
+  --surface: #11131b;
+  --card: #14161f;
+  --border: rgba(255, 255, 255, 0.08);
+  --gold: #f5a623;
+  --emerald: #10b981;
+  --crimson: #ef4444;
+}
+
+html,
+body {
+  background-color: var(--canvas);
+  color: #f5f6fa;
+  font-family: "SF Pro Display", "Segoe UI", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.studio-scrollbar::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+.studio-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.studio-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+}
+
+.studio-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(245, 166, 35, 0.4);
+}

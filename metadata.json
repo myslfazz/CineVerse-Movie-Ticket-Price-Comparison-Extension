@@ -1,0 +1,6 @@
+{
+  "name": "CineVerse — Movie Ticket Price Comparison Extension",
+  "description": "Manifest V3 Chrome Extension workbench to compare Bengaluru cinema ticket prices across BookMyShow, District, PVR INOX, and Cinepolis with live fee/offer breakdowns and weekly price trend graphs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

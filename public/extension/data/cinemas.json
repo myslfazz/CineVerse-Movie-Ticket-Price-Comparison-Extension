@@ -1,0 +1,1274 @@
+{
+  "country": "India",
+  "currency": "INR",
+  "gstOnFeePercent": 18,
+  "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+  "cityList": [
+    "Mumbai",
+    "Delhi NCR",
+    "Bengaluru",
+    "Hyderabad",
+    "Chennai",
+    "Kolkata",
+    "Pune",
+    "Ahmedabad",
+    "Jaipur",
+    "Kochi",
+    "Chandigarh",
+    "Lucknow",
+    "Indore",
+    "Surat",
+    "Nagpur",
+    "Coimbatore"
+  ],
+  "movies": [
+    {
+      "id": "interstellar-imax",
+      "title": "Interstellar (IMAX Re-Release)",
+      "language": "English",
+      "format": "IMAX 2D",
+      "runtime": "2h 49m",
+      "priceMultiplier": 1.15
+    },
+    {
+      "id": "kantara-chapter-1",
+      "title": "Kantara: Chapter 1",
+      "language": "Pan-India",
+      "format": "Dolby Atmos",
+      "runtime": "2h 38m",
+      "priceMultiplier": 1.0
+    },
+    {
+      "id": "dune-messiah",
+      "title": "Dune: Messiah",
+      "language": "English / Hindi",
+      "format": "IMAX / 4DX",
+      "runtime": "2h 44m",
+      "priceMultiplier": 1.2
+    },
+    {
+      "id": "coolie-2d",
+      "title": "Coolie",
+      "language": "Tamil / Telugu / Hindi",
+      "format": "2D",
+      "runtime": "2h 32m",
+      "priceMultiplier": 0.96
+    },
+    {
+      "id": "vikram-2",
+      "title": "Kaithi 2",
+      "language": "Pan-India",
+      "format": "Dolby 7.1",
+      "runtime": "2h 28m",
+      "priceMultiplier": 0.92
+    }
+  ],
+  "cities": {
+    "Mumbai": {
+      "areas": ["Andheri", "Bandra", "Lower Parel", "Malad", "Thane"],
+      "cinemas": [
+        {
+          "id": "bom-pvr-icon-phoenix",
+          "name": "PVR ICON Phoenix Palladium",
+          "area": "Lower Parel",
+          "distanceKm": 1.4,
+          "chain": "PVR INOX",
+          "screenType": "IMAX · Luxe",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "09:30 AM", "tier": "Morning", "delta": -95 },
+            "matinee": { "label": "02:10 PM", "tier": "Matinee", "delta": -30 },
+            "evening": { "label": "07:45 PM", "tier": "Evening", "delta": 65 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 460, "convenienceFee": 52, "url": "https://in.bookmyshow.com/explore/movies-mumbai" },
+            { "name": "District", "basePrice": 445, "convenienceFee": 44, "url": "https://www.district.in/movies" },
+            { "name": "PVR INOX", "basePrice": 450, "convenienceFee": 34, "url": "https://www.pvrcinemas.com" }
+          ],
+          "weeklyTrend": [365, 328, 344, 378, 495, 575, 548]
+        },
+        {
+          "id": "bom-cinepolis-andheri",
+          "name": "Cinepolis Fun Republic",
+          "area": "Andheri",
+          "distanceKm": 2.1,
+          "chain": "Cinepolis",
+          "screenType": "4DX · Dolby Atmos",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "10:00 AM", "tier": "Morning", "delta": -75 },
+            "matinee": { "label": "01:55 PM", "tier": "Matinee", "delta": -25 },
+            "evening": { "label": "08:05 PM", "tier": "Evening", "delta": 50 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 350, "convenienceFee": 44, "url": "https://in.bookmyshow.com/explore/movies-mumbai" },
+            { "name": "District", "basePrice": 340, "convenienceFee": 36, "url": "https://www.district.in/movies" },
+            { "name": "Cinepolis", "basePrice": 335, "convenienceFee": 26, "url": "https://www.cinepolisindia.com" }
+          ],
+          "weeklyTrend": [278, 248, 265, 290, 382, 442, 424]
+        },
+        {
+          "id": "bom-inox-malad",
+          "name": "INOX Inorbit Mall",
+          "area": "Malad",
+          "distanceKm": 3.0,
+          "chain": "PVR INOX",
+          "screenType": "Laser 2D · Atmos",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "09:50 AM", "tier": "Morning", "delta": -65 },
+            "matinee": { "label": "02:25 PM", "tier": "Matinee", "delta": -25 },
+            "evening": { "label": "07:15 PM", "tier": "Evening", "delta": 40 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 325, "convenienceFee": 42, "url": "https://in.bookmyshow.com/explore/movies-mumbai" },
+            { "name": "PVR INOX", "basePrice": 318, "convenienceFee": 28, "url": "https://www.pvrcinemas.com" }
+          ],
+          "weeklyTrend": [254, 228, 242, 264, 348, 405, 388]
+        },
+        {
+          "id": "bom-gaiety-bandra",
+          "name": "Gaiety Galaxy",
+          "area": "Bandra",
+          "distanceKm": 1.8,
+          "chain": "Local Single Screen",
+          "screenType": "2D Classic · Dolby",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:15 AM", "tier": "Morning", "delta": -25 },
+            "matinee": { "label": "01:30 PM", "tier": "Matinee", "delta": -10 },
+            "evening": { "label": "06:45 PM", "tier": "Evening", "delta": 20 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 150, "convenienceFee": 24, "url": "https://in.bookmyshow.com/explore/movies-mumbai" },
+            { "name": "District", "basePrice": 145, "convenienceFee": 18, "url": "https://www.district.in/movies" }
+          ],
+          "weeklyTrend": [132, 118, 125, 136, 165, 185, 178]
+        },
+        {
+          "id": "bom-miraj-thane",
+          "name": "Miraj Cinemas R Mall",
+          "area": "Thane",
+          "distanceKm": 4.2,
+          "chain": "Miraj Cinemas",
+          "screenType": "4K Laser · 7.1",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:05 AM", "tier": "Morning", "delta": -50 },
+            "matinee": { "label": "02:00 PM", "tier": "Matinee", "delta": -20 },
+            "evening": { "label": "07:20 PM", "tier": "Evening", "delta": 30 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 245, "convenienceFee": 32, "url": "https://in.bookmyshow.com/explore/movies-mumbai" },
+            { "name": "District", "basePrice": 238, "convenienceFee": 26, "url": "https://www.district.in/movies" },
+            { "name": "Direct Site", "basePrice": 235, "convenienceFee": 18, "url": "https://www.mirajcinemas.com" }
+          ],
+          "weeklyTrend": [196, 175, 188, 204, 268, 310, 298]
+        },
+        {
+          "id": "bom-mukta-andheri",
+          "name": "Mukta A2 New Excelsior",
+          "area": "Andheri",
+          "distanceKm": 2.9,
+          "chain": "Mukta A2",
+          "screenType": "4K Atmos",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "09:45 AM", "tier": "Morning", "delta": -45 },
+            "matinee": { "label": "01:40 PM", "tier": "Matinee", "delta": -15 },
+            "evening": { "label": "07:00 PM", "tier": "Evening", "delta": 25 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 220, "convenienceFee": 30, "url": "https://in.bookmyshow.com/explore/movies-mumbai" },
+            { "name": "Direct Site", "basePrice": 210, "convenienceFee": 16, "url": "https://www.muktaa2cinemas.com" }
+          ],
+          "weeklyTrend": [174, 158, 168, 182, 238, 275, 262]
+        }
+      ]
+    },
+    "Delhi NCR": {
+      "areas": ["Saket", "Connaught Place", "Gurugram", "Noida", "Dwarka"],
+      "cinemas": [
+        {
+          "id": "del-pvr-directors-saket",
+          "name": "PVR Select Citywalk",
+          "area": "Saket",
+          "distanceKm": 1.3,
+          "chain": "PVR INOX",
+          "screenType": "IMAX 2D · P[XL]",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "09:20 AM", "tier": "Morning", "delta": -90 },
+            "matinee": { "label": "02:00 PM", "tier": "Matinee", "delta": -30 },
+            "evening": { "label": "07:50 PM", "tier": "Evening", "delta": 60 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 420, "convenienceFee": 48, "url": "https://in.bookmyshow.com/explore/movies-national-capital-region-ncr" },
+            { "name": "District", "basePrice": 410, "convenienceFee": 40, "url": "https://www.district.in/movies" },
+            { "name": "PVR INOX", "basePrice": 415, "convenienceFee": 30, "url": "https://www.pvrcinemas.com" }
+          ],
+          "weeklyTrend": [332, 298, 315, 344, 455, 528, 504]
+        },
+        {
+          "id": "del-wave-noida",
+          "name": "Wave Cinemas Sector 18",
+          "area": "Noida",
+          "distanceKm": 2.4,
+          "chain": "Wave",
+          "screenType": "Laser 2D · Atmos",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:00 AM", "tier": "Morning", "delta": -55 },
+            "matinee": { "label": "01:45 PM", "tier": "Matinee", "delta": -20 },
+            "evening": { "label": "07:10 PM", "tier": "Evening", "delta": 35 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 260, "convenienceFee": 36, "url": "https://in.bookmyshow.com/explore/movies-national-capital-region-ncr" },
+            { "name": "District", "basePrice": 252, "convenienceFee": 28, "url": "https://www.district.in/movies" },
+            { "name": "Direct Site", "basePrice": 248, "convenienceFee": 20, "url": "https://www.wavecinemas.com" }
+          ],
+          "weeklyTrend": [206, 186, 196, 214, 282, 326, 312]
+        },
+        {
+          "id": "del-cinepolis-gurugram",
+          "name": "Cinepolis Airia Mall",
+          "area": "Gurugram",
+          "distanceKm": 3.2,
+          "chain": "Cinepolis",
+          "screenType": "4DX · Macro XE",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "09:45 AM", "tier": "Morning", "delta": -70 },
+            "matinee": { "label": "02:15 PM", "tier": "Matinee", "delta": -25 },
+            "evening": { "label": "08:00 PM", "tier": "Evening", "delta": 45 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 340, "convenienceFee": 42, "url": "https://in.bookmyshow.com/explore/movies-national-capital-region-ncr" },
+            { "name": "District", "basePrice": 330, "convenienceFee": 34, "url": "https://www.district.in/movies" },
+            { "name": "Cinepolis", "basePrice": 325, "convenienceFee": 24, "url": "https://www.cinepolisindia.com" }
+          ],
+          "weeklyTrend": [268, 240, 255, 278, 368, 425, 408]
+        },
+        {
+          "id": "del-pvr-plaza-cp",
+          "name": "PVR Plaza Connaught Place",
+          "area": "Connaught Place",
+          "distanceKm": 1.1,
+          "chain": "PVR INOX",
+          "screenType": "Heritage · Atmos",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:15 AM", "tier": "Morning", "delta": -60 },
+            "matinee": { "label": "01:30 PM", "tier": "Matinee", "delta": -20 },
+            "evening": { "label": "06:55 PM", "tier": "Evening", "delta": 35 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 295, "convenienceFee": 38, "url": "https://in.bookmyshow.com/explore/movies-national-capital-region-ncr" },
+            { "name": "PVR INOX", "basePrice": 288, "convenienceFee": 26, "url": "https://www.pvrcinemas.com" }
+          ],
+          "weeklyTrend": [232, 208, 222, 240, 316, 366, 350]
+        },
+        {
+          "id": "del-miraj-dwarka",
+          "name": "Miraj Cinemas Pacific",
+          "area": "Dwarka",
+          "distanceKm": 2.7,
+          "chain": "Miraj Cinemas",
+          "screenType": "2D Digital · 7.1",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "09:50 AM", "tier": "Morning", "delta": -45 },
+            "matinee": { "label": "01:20 PM", "tier": "Matinee", "delta": -15 },
+            "evening": { "label": "07:05 PM", "tier": "Evening", "delta": 25 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 225, "convenienceFee": 30, "url": "https://in.bookmyshow.com/explore/movies-national-capital-region-ncr" },
+            { "name": "District", "basePrice": 218, "convenienceFee": 24, "url": "https://www.district.in/movies" },
+            { "name": "Direct Site", "basePrice": 215, "convenienceFee": 16, "url": "https://www.mirajcinemas.com" }
+          ],
+          "weeklyTrend": [178, 160, 170, 185, 242, 280, 268]
+        }
+      ]
+    },
+    "Bengaluru": {
+      "areas": ["Koramangala", "Indiranagar", "Malleswaram", "Whitefield", "Jayanagar"],
+      "cinemas": [
+        {
+          "id": "blr-pvr-nexus",
+          "name": "PVR Nexus Mall",
+          "area": "Koramangala",
+          "distanceKm": 1.2,
+          "chain": "PVR INOX",
+          "screenType": "P[XL] · Dolby Atmos",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "09:45 AM", "tier": "Morning", "delta": -70 },
+            "matinee": { "label": "02:15 PM", "tier": "Matinee", "delta": -30 },
+            "evening": { "label": "07:30 PM", "tier": "Evening", "delta": 45 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 320, "convenienceFee": 42, "url": "https://in.bookmyshow.com/explore/movies-bengaluru" },
+            { "name": "District", "basePrice": 315, "convenienceFee": 36, "url": "https://www.district.in/movies" },
+            { "name": "PVR INOX", "basePrice": 320, "convenienceFee": 28, "url": "https://www.pvrcinemas.com" }
+          ],
+          "weeklyTrend": [248, 224, 236, 255, 342, 398, 385]
+        },
+        {
+          "id": "blr-mukunda-dolby",
+          "name": "Mukunda Dolby Atmos",
+          "area": "Koramangala",
+          "distanceKm": 1.8,
+          "chain": "Local Single Screen",
+          "screenType": "4K Laser · Atmos",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:00 AM", "tier": "Morning", "delta": -40 },
+            "matinee": { "label": "01:30 PM", "tier": "Matinee", "delta": -15 },
+            "evening": { "label": "07:00 PM", "tier": "Evening", "delta": 20 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 210, "convenienceFee": 29, "url": "https://in.bookmyshow.com/explore/movies-bengaluru" },
+            { "name": "District", "basePrice": 205, "convenienceFee": 24, "url": "https://www.district.in/movies" }
+          ],
+          "weeklyTrend": [168, 152, 160, 174, 228, 260, 248]
+        },
+        {
+          "id": "blr-inox-lido",
+          "name": "INOX Lido 100ft Road",
+          "area": "Indiranagar",
+          "distanceKm": 1.6,
+          "chain": "PVR INOX",
+          "screenType": "Laser 2D · Insignia",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "09:30 AM", "tier": "Morning", "delta": -65 },
+            "matinee": { "label": "02:30 PM", "tier": "Matinee", "delta": -20 },
+            "evening": { "label": "08:00 PM", "tier": "Evening", "delta": 45 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 335, "convenienceFee": 44, "url": "https://in.bookmyshow.com/explore/movies-bengaluru" },
+            { "name": "District", "basePrice": 325, "convenienceFee": 36, "url": "https://www.district.in/movies" },
+            { "name": "PVR INOX", "basePrice": 330, "convenienceFee": 28, "url": "https://www.pvrcinemas.com" }
+          ],
+          "weeklyTrend": [265, 240, 255, 272, 360, 415, 402]
+        },
+        {
+          "id": "blr-pvr-orion",
+          "name": "PVR Orion Mall",
+          "area": "Malleswaram",
+          "distanceKm": 1.1,
+          "chain": "PVR INOX",
+          "screenType": "IMAX 2D · Gold",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "09:15 AM", "tier": "Morning", "delta": -85 },
+            "matinee": { "label": "01:20 PM", "tier": "Matinee", "delta": -35 },
+            "evening": { "label": "07:45 PM", "tier": "Evening", "delta": 55 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 390, "convenienceFee": 48, "url": "https://in.bookmyshow.com/explore/movies-bengaluru" },
+            { "name": "District", "basePrice": 385, "convenienceFee": 40, "url": "https://www.district.in/movies" },
+            { "name": "PVR INOX", "basePrice": 380, "convenienceFee": 30, "url": "https://www.pvrcinemas.com" }
+          ],
+          "weeklyTrend": [310, 278, 294, 322, 428, 495, 476]
+        },
+        {
+          "id": "blr-cinepolis-shantiniketan",
+          "name": "Cinepolis Nexus Shantiniketan",
+          "area": "Whitefield",
+          "distanceKm": 1.4,
+          "chain": "Cinepolis",
+          "screenType": "IMAX · 4DX",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "09:40 AM", "tier": "Morning", "delta": -75 },
+            "matinee": { "label": "02:05 PM", "tier": "Matinee", "delta": -30 },
+            "evening": { "label": "07:55 PM", "tier": "Evening", "delta": 50 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 350, "convenienceFee": 45, "url": "https://in.bookmyshow.com/explore/movies-bengaluru" },
+            { "name": "District", "basePrice": 340, "convenienceFee": 36, "url": "https://www.district.in/movies" },
+            { "name": "Cinepolis", "basePrice": 335, "convenienceFee": 24, "url": "https://www.cinepolisindia.com" }
+          ],
+          "weeklyTrend": [278, 248, 264, 286, 378, 438, 422]
+        },
+        {
+          "id": "blr-urvashi-jayanagar",
+          "name": "Urvashi Digital 4K",
+          "area": "Jayanagar",
+          "distanceKm": 2.1,
+          "chain": "Local Single Screen",
+          "screenType": "4K RGB Laser · Atmos",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "09:50 AM", "tier": "Morning", "delta": -30 },
+            "matinee": { "label": "01:25 PM", "tier": "Matinee", "delta": -10 },
+            "evening": { "label": "06:40 PM", "tier": "Evening", "delta": 15 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 195, "convenienceFee": 26, "url": "https://in.bookmyshow.com/explore/movies-bengaluru" },
+            { "name": "District", "basePrice": 190, "convenienceFee": 22, "url": "https://www.district.in/movies" }
+          ],
+          "weeklyTrend": [156, 142, 149, 162, 206, 238, 226]
+        }
+      ]
+    },
+    "Hyderabad": {
+      "areas": ["Banjara Hills", "Gachibowli", "Hitech City", "Kukatpally", "Secunderabad"],
+      "cinemas": [
+        {
+          "id": "hyd-amb-gachibowli",
+          "name": "AMB Cinemas Gachibowli",
+          "area": "Gachibowli",
+          "distanceKm": 1.3,
+          "chain": "Asian Cinemas",
+          "screenType": "Barco Laser · Atmos",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "09:45 AM", "tier": "Morning", "delta": -35 },
+            "matinee": { "label": "02:10 PM", "tier": "Matinee", "delta": -10 },
+            "evening": { "label": "07:30 PM", "tier": "Evening", "delta": 35 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 295, "convenienceFee": 36, "url": "https://in.bookmyshow.com/explore/movies-hyderabad" },
+            { "name": "District", "basePrice": 295, "convenienceFee": 30, "url": "https://www.district.in/movies" },
+            { "name": "Direct Site", "basePrice": 290, "convenienceFee": 20, "url": "https://www.ambcinemas.in" }
+          ],
+          "weeklyTrend": [248, 235, 242, 256, 295, 315, 310]
+        },
+        {
+          "id": "hyd-prasads-pcx",
+          "name": "Prasads Multiplex PCX",
+          "area": "Banjara Hills",
+          "distanceKm": 2.1,
+          "chain": "Asian Cinemas",
+          "screenType": "PCX Large Format",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "09:15 AM", "tier": "Morning", "delta": -30 },
+            "matinee": { "label": "01:45 PM", "tier": "Matinee", "delta": -10 },
+            "evening": { "label": "07:00 PM", "tier": "Evening", "delta": 30 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 250, "convenienceFee": 32, "url": "https://in.bookmyshow.com/explore/movies-hyderabad" },
+            { "name": "District", "basePrice": 250, "convenienceFee": 26, "url": "https://www.district.in/movies" }
+          ],
+          "weeklyTrend": [210, 198, 204, 215, 255, 275, 270]
+        },
+        {
+          "id": "hyd-pvr-nexus",
+          "name": "PVR Nexus Kukatpally",
+          "area": "Kukatpally",
+          "distanceKm": 2.9,
+          "chain": "PVR INOX",
+          "screenType": "4DX · Atmos",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:10 AM", "tier": "Morning", "delta": -40 },
+            "matinee": { "label": "02:25 PM", "tier": "Matinee", "delta": -15 },
+            "evening": { "label": "07:45 PM", "tier": "Evening", "delta": 30 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 280, "convenienceFee": 38, "url": "https://in.bookmyshow.com/explore/movies-hyderabad" },
+            { "name": "PVR INOX", "basePrice": 275, "convenienceFee": 26, "url": "https://www.pvrcinemas.com" }
+          ],
+          "weeklyTrend": [232, 218, 224, 238, 286, 305, 298]
+        },
+        {
+          "id": "hyd-asian-m-cube",
+          "name": "Asian M Cube Attapur",
+          "area": "Secunderabad",
+          "distanceKm": 3.5,
+          "chain": "Asian Cinemas",
+          "screenType": "4K Dolby 7.1",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:00 AM", "tier": "Morning", "delta": -25 },
+            "matinee": { "label": "01:30 PM", "tier": "Matinee", "delta": -10 },
+            "evening": { "label": "06:45 PM", "tier": "Evening", "delta": 20 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 175, "convenienceFee": 24, "url": "https://in.bookmyshow.com/explore/movies-hyderabad" },
+            { "name": "District", "basePrice": 170, "convenienceFee": 18, "url": "https://www.district.in/movies" }
+          ],
+          "weeklyTrend": [148, 138, 142, 152, 178, 195, 190]
+        },
+        {
+          "id": "hyd-cinepolis-hitech",
+          "name": "Cinepolis DSL Virtue",
+          "area": "Hitech City",
+          "distanceKm": 2.4,
+          "chain": "Cinepolis",
+          "screenType": "Laser 2D · Atmos",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "09:50 AM", "tier": "Morning", "delta": -30 },
+            "matinee": { "label": "02:00 PM", "tier": "Matinee", "delta": -10 },
+            "evening": { "label": "07:20 PM", "tier": "Evening", "delta": 25 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 240, "convenienceFee": 32, "url": "https://in.bookmyshow.com/explore/movies-hyderabad" },
+            { "name": "Cinepolis", "basePrice": 235, "convenienceFee": 22, "url": "https://www.cinepolisindia.com" }
+          ],
+          "weeklyTrend": [198, 186, 194, 206, 248, 270, 262]
+        }
+      ]
+    },
+    "Chennai": {
+      "areas": ["Royapettah", "Velachery", "Anna Nagar", "T Nagar", "OMR"],
+      "cinemas": [
+        {
+          "id": "maa-sathyam-spi",
+          "name": "PVR Sathyam Cinemas",
+          "area": "Royapettah",
+          "distanceKm": 1.1,
+          "chain": "Sathyam/SPI",
+          "screenType": "R3D · Dolby Atmos",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "09:40 AM", "tier": "Morning", "delta": -35 },
+            "matinee": { "label": "02:15 PM", "tier": "Matinee", "delta": -10 },
+            "evening": { "label": "07:15 PM", "tier": "Evening", "delta": 20 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 190, "convenienceFee": 28, "url": "https://in.bookmyshow.com/explore/movies-chennai" },
+            { "name": "District", "basePrice": 190, "convenienceFee": 22, "url": "https://www.district.in/movies" },
+            { "name": "PVR INOX", "basePrice": 190, "convenienceFee": 20, "url": "https://www.pvrcinemas.com" }
+          ],
+          "weeklyTrend": [168, 152, 160, 172, 196, 212, 208]
+        },
+        {
+          "id": "maa-jazz-velachery",
+          "name": "PVR Luxe Phoenix Marketcity",
+          "area": "Velachery",
+          "distanceKm": 2.3,
+          "chain": "PVR INOX",
+          "screenType": "IMAX 2D · Atmos",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "09:30 AM", "tier": "Morning", "delta": -40 },
+            "matinee": { "label": "01:50 PM", "tier": "Matinee", "delta": -10 },
+            "evening": { "label": "07:40 PM", "tier": "Evening", "delta": 25 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 210, "convenienceFee": 30, "url": "https://in.bookmyshow.com/explore/movies-chennai" },
+            { "name": "PVR INOX", "basePrice": 210, "convenienceFee": 22, "url": "https://www.pvrcinemas.com" }
+          ],
+          "weeklyTrend": [178, 164, 172, 184, 214, 228, 224]
+        },
+        {
+          "id": "maa-devi-tnagar",
+          "name": "Devi Cineplex",
+          "area": "T Nagar",
+          "distanceKm": 1.9,
+          "chain": "Local Single Screen",
+          "screenType": "4K Atmos",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:00 AM", "tier": "Morning", "delta": -20 },
+            "matinee": { "label": "02:00 PM", "tier": "Matinee", "delta": 0 },
+            "evening": { "label": "06:30 PM", "tier": "Evening", "delta": 10 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 150, "convenienceFee": 22, "url": "https://in.bookmyshow.com/explore/movies-chennai" },
+            { "name": "District", "basePrice": 150, "convenienceFee": 18, "url": "https://www.district.in/movies" }
+          ],
+          "weeklyTrend": [132, 120, 128, 138, 155, 168, 164]
+        },
+        {
+          "id": "maa-ags-omr",
+          "name": "AGS Cinemas Navalur",
+          "area": "OMR",
+          "distanceKm": 3.4,
+          "chain": "Sathyam/SPI",
+          "screenType": "Laser 2D · 7.1",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:15 AM", "tier": "Morning", "delta": -25 },
+            "matinee": { "label": "01:40 PM", "tier": "Matinee", "delta": -10 },
+            "evening": { "label": "07:05 PM", "tier": "Evening", "delta": 15 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 165, "convenienceFee": 24, "url": "https://in.bookmyshow.com/explore/movies-chennai" },
+            { "name": "Direct Site", "basePrice": 160, "convenienceFee": 14, "url": "https://www.agscinemas.com" }
+          ],
+          "weeklyTrend": [142, 130, 136, 148, 172, 188, 182]
+        }
+      ]
+    },
+    "Kolkata": {
+      "areas": ["South City", "Salt Lake", "Park Street", "New Town"],
+      "cinemas": [
+        {
+          "id": "ccu-inox-southcity",
+          "name": "INOX South City Mall",
+          "area": "South City",
+          "distanceKm": 1.6,
+          "chain": "PVR INOX",
+          "screenType": "IMAX 2D · Atmos",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "09:45 AM", "tier": "Morning", "delta": -55 },
+            "matinee": { "label": "02:10 PM", "tier": "Matinee", "delta": -20 },
+            "evening": { "label": "07:30 PM", "tier": "Evening", "delta": 40 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 280, "convenienceFee": 36, "url": "https://in.bookmyshow.com/explore/movies-kolkata" },
+            { "name": "District", "basePrice": 272, "convenienceFee": 30, "url": "https://www.district.in/movies" },
+            { "name": "PVR INOX", "basePrice": 275, "convenienceFee": 24, "url": "https://www.pvrcinemas.com" }
+          ],
+          "weeklyTrend": [218, 196, 208, 224, 298, 345, 332]
+        },
+        {
+          "id": "ccu-cinepolis-acropolis",
+          "name": "Cinepolis Acropolis",
+          "area": "New Town",
+          "distanceKm": 2.9,
+          "chain": "Cinepolis",
+          "screenType": "Laser 2D · 7.1",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:15 AM", "tier": "Morning", "delta": -45 },
+            "matinee": { "label": "01:55 PM", "tier": "Matinee", "delta": -15 },
+            "evening": { "label": "07:10 PM", "tier": "Evening", "delta": 30 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 230, "convenienceFee": 30, "url": "https://in.bookmyshow.com/explore/movies-kolkata" },
+            { "name": "Cinepolis", "basePrice": 225, "convenienceFee": 20, "url": "https://www.cinepolisindia.com" }
+          ],
+          "weeklyTrend": [182, 165, 174, 188, 245, 282, 272]
+        },
+        {
+          "id": "ccu-miraj-saltlake",
+          "name": "Miraj Cinemas Newtown",
+          "area": "Salt Lake",
+          "distanceKm": 2.2,
+          "chain": "Miraj Cinemas",
+          "screenType": "2D Digital · Atmos",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:00 AM", "tier": "Morning", "delta": -35 },
+            "matinee": { "label": "01:30 PM", "tier": "Matinee", "delta": -10 },
+            "evening": { "label": "06:50 PM", "tier": "Evening", "delta": 25 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 185, "convenienceFee": 26, "url": "https://in.bookmyshow.com/explore/movies-kolkata" },
+            { "name": "District", "basePrice": 180, "convenienceFee": 20, "url": "https://www.district.in/movies" }
+          ],
+          "weeklyTrend": [148, 134, 142, 154, 198, 228, 218]
+        },
+        {
+          "id": "ccu-nandan-park",
+          "name": "Priya Cinema Deshapriya",
+          "area": "Park Street",
+          "distanceKm": 1.8,
+          "chain": "Local Single Screen",
+          "screenType": "2D Heritage · Dolby",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:30 AM", "tier": "Morning", "delta": -20 },
+            "matinee": { "label": "01:45 PM", "tier": "Matinee", "delta": 0 },
+            "evening": { "label": "06:30 PM", "tier": "Evening", "delta": 15 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 120, "convenienceFee": 18, "url": "https://in.bookmyshow.com/explore/movies-kolkata" },
+            { "name": "Direct Site", "basePrice": 115, "convenienceFee": 10, "url": "https://www.priyacinema.in" }
+          ],
+          "weeklyTrend": [104, 95, 100, 108, 132, 148, 142]
+        }
+      ]
+    },
+    "Pune": {
+      "areas": ["Viman Nagar", "Hinjewadi", "Koregaon Park", "Wakad"],
+      "cinemas": [
+        {
+          "id": "pnq-pvr-phoenix",
+          "name": "PVR Phoenix Marketcity",
+          "area": "Viman Nagar",
+          "distanceKm": 1.5,
+          "chain": "PVR INOX",
+          "screenType": "4DX · Dolby Atmos",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "09:40 AM", "tier": "Morning", "delta": -65 },
+            "matinee": { "label": "02:05 PM", "tier": "Matinee", "delta": -25 },
+            "evening": { "label": "07:40 PM", "tier": "Evening", "delta": 45 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 310, "convenienceFee": 40, "url": "https://in.bookmyshow.com/explore/movies-pune" },
+            { "name": "District", "basePrice": 302, "convenienceFee": 34, "url": "https://www.district.in/movies" },
+            { "name": "PVR INOX", "basePrice": 305, "convenienceFee": 26, "url": "https://www.pvrcinemas.com" }
+          ],
+          "weeklyTrend": [244, 218, 232, 250, 332, 386, 370]
+        },
+        {
+          "id": "pnq-cinepolis-westend",
+          "name": "Cinepolis Westend Mall",
+          "area": "Wakad",
+          "distanceKm": 2.6,
+          "chain": "Cinepolis",
+          "screenType": "IMAX 2D · Atmos",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "09:30 AM", "tier": "Morning", "delta": -60 },
+            "matinee": { "label": "01:55 PM", "tier": "Matinee", "delta": -20 },
+            "evening": { "label": "07:50 PM", "tier": "Evening", "delta": 40 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 295, "convenienceFee": 38, "url": "https://in.bookmyshow.com/explore/movies-pune" },
+            { "name": "Cinepolis", "basePrice": 288, "convenienceFee": 24, "url": "https://www.cinepolisindia.com" }
+          ],
+          "weeklyTrend": [232, 208, 220, 238, 314, 364, 348]
+        },
+        {
+          "id": "pnq-citypride-hinjewadi",
+          "name": "City Pride Grand",
+          "area": "Hinjewadi",
+          "distanceKm": 2.2,
+          "chain": "Local Single Screen",
+          "screenType": "4K Atmos",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:00 AM", "tier": "Morning", "delta": -40 },
+            "matinee": { "label": "01:30 PM", "tier": "Matinee", "delta": -15 },
+            "evening": { "label": "06:50 PM", "tier": "Evening", "delta": 25 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 210, "convenienceFee": 28, "url": "https://in.bookmyshow.com/explore/movies-pune" },
+            { "name": "District", "basePrice": 205, "convenienceFee": 22, "url": "https://www.district.in/movies" }
+          ],
+          "weeklyTrend": [168, 152, 160, 174, 228, 260, 248]
+        },
+        {
+          "id": "pnq-inox-bund",
+          "name": "INOX Bund Garden",
+          "area": "Koregaon Park",
+          "distanceKm": 1.8,
+          "chain": "PVR INOX",
+          "screenType": "Laser 2D · 7.1",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:15 AM", "tier": "Morning", "delta": -45 },
+            "matinee": { "label": "02:20 PM", "tier": "Matinee", "delta": -15 },
+            "evening": { "label": "07:15 PM", "tier": "Evening", "delta": 30 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 255, "convenienceFee": 34, "url": "https://in.bookmyshow.com/explore/movies-pune" },
+            { "name": "PVR INOX", "basePrice": 248, "convenienceFee": 24, "url": "https://www.pvrcinemas.com" }
+          ],
+          "weeklyTrend": [198, 178, 190, 206, 272, 316, 302]
+        }
+      ]
+    },
+    "Ahmedabad": {
+      "areas": ["SG Highway", "Vastrapur", "Maninagar", "Prahlad Nagar"],
+      "cinemas": [
+        {
+          "id": "amd-pvr-acropolis",
+          "name": "PVR Acropolis Mall",
+          "area": "SG Highway",
+          "distanceKm": 1.5,
+          "chain": "PVR INOX",
+          "screenType": "4K Atmos · P[XL]",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "09:45 AM", "tier": "Morning", "delta": -55 },
+            "matinee": { "label": "02:00 PM", "tier": "Matinee", "delta": -20 },
+            "evening": { "label": "07:35 PM", "tier": "Evening", "delta": 35 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 270, "convenienceFee": 36, "url": "https://in.bookmyshow.com/explore/movies-ahmedabad" },
+            { "name": "District", "basePrice": 262, "convenienceFee": 28, "url": "https://www.district.in/movies" },
+            { "name": "PVR INOX", "basePrice": 265, "convenienceFee": 22, "url": "https://www.pvrcinemas.com" }
+          ],
+          "weeklyTrend": [212, 190, 202, 218, 286, 332, 318]
+        },
+        {
+          "id": "amd-cinepolis-alpha",
+          "name": "Cinepolis Nexus Ahmedabad One",
+          "area": "Vastrapur",
+          "distanceKm": 2.1,
+          "chain": "Cinepolis",
+          "screenType": "VIP · Dolby Atmos",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:10 AM", "tier": "Morning", "delta": -50 },
+            "matinee": { "label": "01:50 PM", "tier": "Matinee", "delta": -15 },
+            "evening": { "label": "07:15 PM", "tier": "Evening", "delta": 30 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 255, "convenienceFee": 34, "url": "https://in.bookmyshow.com/explore/movies-ahmedabad" },
+            { "name": "Cinepolis", "basePrice": 248, "convenienceFee": 22, "url": "https://www.cinepolisindia.com" }
+          ],
+          "weeklyTrend": [198, 178, 190, 206, 268, 310, 298]
+        },
+        {
+          "id": "amd-mukta-maninagar",
+          "name": "Mukta A2 Rajyash",
+          "area": "Maninagar",
+          "distanceKm": 2.8,
+          "chain": "Mukta A2",
+          "screenType": "2D Digital · 7.1",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:00 AM", "tier": "Morning", "delta": -30 },
+            "matinee": { "label": "01:30 PM", "tier": "Matinee", "delta": -10 },
+            "evening": { "label": "06:45 PM", "tier": "Evening", "delta": 20 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 175, "convenienceFee": 24, "url": "https://in.bookmyshow.com/explore/movies-ahmedabad" },
+            { "name": "Direct Site", "basePrice": 168, "convenienceFee": 14, "url": "https://www.muktaa2cinemas.com" }
+          ],
+          "weeklyTrend": [142, 128, 136, 146, 188, 218, 208]
+        }
+      ]
+    },
+    "Jaipur": {
+      "areas": ["Malviya Nagar", "Vaishali Nagar", "MI Road"],
+      "cinemas": [
+        {
+          "id": "jai-rajmandir",
+          "name": "Raj Mandir Cinema",
+          "area": "MI Road",
+          "distanceKm": 1.2,
+          "chain": "Local Single Screen",
+          "screenType": "Heritage Palace · 4K",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:00 AM", "tier": "Morning", "delta": -25 },
+            "matinee": { "label": "01:30 PM", "tier": "Matinee", "delta": -10 },
+            "evening": { "label": "06:45 PM", "tier": "Evening", "delta": 20 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 165, "convenienceFee": 24, "url": "https://in.bookmyshow.com/explore/movies-jaipur" },
+            { "name": "District", "basePrice": 160, "convenienceFee": 18, "url": "https://www.district.in/movies" }
+          ],
+          "weeklyTrend": [138, 124, 132, 142, 180, 206, 198]
+        },
+        {
+          "id": "jai-cinepolis-wtp",
+          "name": "Cinepolis World Trade Park",
+          "area": "Malviya Nagar",
+          "distanceKm": 2.4,
+          "chain": "Cinepolis",
+          "screenType": "Laser 2D · Atmos",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "09:45 AM", "tier": "Morning", "delta": -50 },
+            "matinee": { "label": "02:05 PM", "tier": "Matinee", "delta": -20 },
+            "evening": { "label": "07:35 PM", "tier": "Evening", "delta": 35 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 265, "convenienceFee": 36, "url": "https://in.bookmyshow.com/explore/movies-jaipur" },
+            { "name": "Cinepolis", "basePrice": 258, "convenienceFee": 22, "url": "https://www.cinepolisindia.com" }
+          ],
+          "weeklyTrend": [208, 186, 198, 214, 282, 326, 312]
+        },
+        {
+          "id": "jai-inox-vaishali",
+          "name": "INOX Elements Mall",
+          "area": "Vaishali Nagar",
+          "distanceKm": 3.1,
+          "chain": "PVR INOX",
+          "screenType": "2D Digital · 7.1",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:15 AM", "tier": "Morning", "delta": -40 },
+            "matinee": { "label": "01:55 PM", "tier": "Matinee", "delta": -15 },
+            "evening": { "label": "07:10 PM", "tier": "Evening", "delta": 25 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 225, "convenienceFee": 30, "url": "https://in.bookmyshow.com/explore/movies-jaipur" },
+            { "name": "PVR INOX", "basePrice": 218, "convenienceFee": 22, "url": "https://www.pvrcinemas.com" }
+          ],
+          "weeklyTrend": [178, 160, 170, 184, 240, 278, 266]
+        }
+      ]
+    },
+    "Kochi": {
+      "areas": ["Edappally", "MG Road", "Kakkanad"],
+      "cinemas": [
+        {
+          "id": "cok-pvr-lulu",
+          "name": "PVR Lulu Mall",
+          "area": "Edappally",
+          "distanceKm": 1.3,
+          "chain": "PVR INOX",
+          "screenType": "P[XL] · Dolby Atmos",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "09:40 AM", "tier": "Morning", "delta": -40 },
+            "matinee": { "label": "02:00 PM", "tier": "Matinee", "delta": -15 },
+            "evening": { "label": "07:25 PM", "tier": "Evening", "delta": 30 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 230, "convenienceFee": 32, "url": "https://in.bookmyshow.com/explore/movies-kochi" },
+            { "name": "District", "basePrice": 225, "convenienceFee": 26, "url": "https://www.district.in/movies" },
+            { "name": "PVR INOX", "basePrice": 225, "convenienceFee": 20, "url": "https://www.pvrcinemas.com" }
+          ],
+          "weeklyTrend": [186, 168, 178, 192, 248, 286, 276]
+        },
+        {
+          "id": "cok-cinepolis-centre",
+          "name": "Cinepolis Centre Square",
+          "area": "MG Road",
+          "distanceKm": 2.0,
+          "chain": "Cinepolis",
+          "screenType": "Laser 2D · 7.1",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:15 AM", "tier": "Morning", "delta": -30 },
+            "matinee": { "label": "01:45 PM", "tier": "Matinee", "delta": -10 },
+            "evening": { "label": "07:05 PM", "tier": "Evening", "delta": 20 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 195, "convenienceFee": 26, "url": "https://in.bookmyshow.com/explore/movies-kochi" },
+            { "name": "Cinepolis", "basePrice": 190, "convenienceFee": 18, "url": "https://www.cinepolisindia.com" }
+          ],
+          "weeklyTrend": [158, 144, 152, 164, 210, 242, 232]
+        },
+        {
+          "id": "cok-vanitha-vineetha",
+          "name": "Vanitha Vineetha 4K",
+          "area": "Kakkanad",
+          "distanceKm": 2.8,
+          "chain": "Local Single Screen",
+          "screenType": "4K RGB Laser · Atmos",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:00 AM", "tier": "Morning", "delta": -20 },
+            "matinee": { "label": "01:30 PM", "tier": "Matinee", "delta": 0 },
+            "evening": { "label": "06:45 PM", "tier": "Evening", "delta": 15 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 150, "convenienceFee": 22, "url": "https://in.bookmyshow.com/explore/movies-kochi" },
+            { "name": "District", "basePrice": 145, "convenienceFee": 16, "url": "https://www.district.in/movies" }
+          ],
+          "weeklyTrend": [128, 118, 124, 134, 162, 182, 176]
+        }
+      ]
+    },
+    "Chandigarh": {
+      "areas": ["Sector 17", "Elante", "Mohali"],
+      "cinemas": [
+        {
+          "id": "ixc-pvr-elante",
+          "name": "PVR Elante Mall",
+          "area": "Elante",
+          "distanceKm": 1.4,
+          "chain": "PVR INOX",
+          "screenType": "4DX · Dolby Atmos",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "09:45 AM", "tier": "Morning", "delta": -60 },
+            "matinee": { "label": "02:05 PM", "tier": "Matinee", "delta": -20 },
+            "evening": { "label": "07:35 PM", "tier": "Evening", "delta": 40 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 290, "convenienceFee": 38, "url": "https://in.bookmyshow.com/explore/movies-chandigarh" },
+            { "name": "PVR INOX", "basePrice": 284, "convenienceFee": 26, "url": "https://www.pvrcinemas.com" }
+          ],
+          "weeklyTrend": [228, 204, 218, 236, 310, 358, 344]
+        },
+        {
+          "id": "ixc-cinepolis-mohali",
+          "name": "Cinepolis Bestech Square",
+          "area": "Mohali",
+          "distanceKm": 2.9,
+          "chain": "Cinepolis",
+          "screenType": "Laser 2D · 7.1",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:10 AM", "tier": "Morning", "delta": -45 },
+            "matinee": { "label": "01:45 PM", "tier": "Matinee", "delta": -15 },
+            "evening": { "label": "07:10 PM", "tier": "Evening", "delta": 25 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 235, "convenienceFee": 32, "url": "https://in.bookmyshow.com/explore/movies-chandigarh" },
+            { "name": "Cinepolis", "basePrice": 228, "convenienceFee": 22, "url": "https://www.cinepolisindia.com" }
+          ],
+          "weeklyTrend": [186, 168, 178, 192, 250, 290, 278]
+        }
+      ]
+    },
+    "Lucknow": {
+      "areas": ["Gomti Nagar", "Hazratganj", "Alambagh"],
+      "cinemas": [
+        {
+          "id": "lko-inox-palassio",
+          "name": "INOX Phoenix Palassio",
+          "area": "Gomti Nagar",
+          "distanceKm": 1.6,
+          "chain": "PVR INOX",
+          "screenType": "IMAX 2D · Atmos",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "09:45 AM", "tier": "Morning", "delta": -50 },
+            "matinee": { "label": "02:00 PM", "tier": "Matinee", "delta": -20 },
+            "evening": { "label": "07:30 PM", "tier": "Evening", "delta": 35 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 265, "convenienceFee": 34, "url": "https://in.bookmyshow.com/explore/movies-lucknow" },
+            { "name": "District", "basePrice": 258, "convenienceFee": 28, "url": "https://www.district.in/movies" },
+            { "name": "PVR INOX", "basePrice": 260, "convenienceFee": 22, "url": "https://www.pvrcinemas.com" }
+          ],
+          "weeklyTrend": [208, 186, 198, 214, 282, 326, 312]
+        },
+        {
+          "id": "lko-wave-gomti",
+          "name": "Wave Cinemas West End",
+          "area": "Hazratganj",
+          "distanceKm": 2.4,
+          "chain": "Wave",
+          "screenType": "2D Digital · 7.1",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:10 AM", "tier": "Morning", "delta": -35 },
+            "matinee": { "label": "01:40 PM", "tier": "Matinee", "delta": -10 },
+            "evening": { "label": "07:05 PM", "tier": "Evening", "delta": 25 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 205, "convenienceFee": 28, "url": "https://in.bookmyshow.com/explore/movies-lucknow" },
+            { "name": "Direct Site", "basePrice": 198, "convenienceFee": 16, "url": "https://www.wavecinemas.com" }
+          ],
+          "weeklyTrend": [164, 148, 156, 170, 222, 256, 246]
+        }
+      ]
+    },
+    "Indore": {
+      "areas": ["Vijay Nagar", "MG Road", "Rajendra Nagar"],
+      "cinemas": [
+        {
+          "id": "idr-pvr-ti",
+          "name": "PVR Treasure Island",
+          "area": "MG Road",
+          "distanceKm": 1.3,
+          "chain": "PVR INOX",
+          "screenType": "Laser 2D · Atmos",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "09:50 AM", "tier": "Morning", "delta": -45 },
+            "matinee": { "label": "02:00 PM", "tier": "Matinee", "delta": -15 },
+            "evening": { "label": "07:25 PM", "tier": "Evening", "delta": 30 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 240, "convenienceFee": 32, "url": "https://in.bookmyshow.com/explore/movies-indore" },
+            { "name": "PVR INOX", "basePrice": 235, "convenienceFee": 22, "url": "https://www.pvrcinemas.com" }
+          ],
+          "weeklyTrend": [190, 170, 182, 196, 256, 296, 284]
+        },
+        {
+          "id": "idr-miraj-vijay",
+          "name": "Miraj Cinemas Velocity",
+          "area": "Vijay Nagar",
+          "distanceKm": 2.1,
+          "chain": "Miraj Cinemas",
+          "screenType": "4K Atmos",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:15 AM", "tier": "Morning", "delta": -30 },
+            "matinee": { "label": "01:40 PM", "tier": "Matinee", "delta": -10 },
+            "evening": { "label": "07:00 PM", "tier": "Evening", "delta": 20 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 180, "convenienceFee": 24, "url": "https://in.bookmyshow.com/explore/movies-indore" },
+            { "name": "District", "basePrice": 175, "convenienceFee": 20, "url": "https://www.district.in/movies" }
+          ],
+          "weeklyTrend": [146, 132, 140, 152, 196, 226, 218]
+        }
+      ]
+    },
+    "Surat": {
+      "areas": ["Vesu", "Adajan", "Piplod"],
+      "cinemas": [
+        {
+          "id": "stv-pvr-rahulraj",
+          "name": "PVR Rahul Raj Mall",
+          "area": "Piplod",
+          "distanceKm": 1.4,
+          "chain": "PVR INOX",
+          "screenType": "4DX · Atmos",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "09:45 AM", "tier": "Morning", "delta": -45 },
+            "matinee": { "label": "02:05 PM", "tier": "Matinee", "delta": -15 },
+            "evening": { "label": "07:35 PM", "tier": "Evening", "delta": 30 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 250, "convenienceFee": 32, "url": "https://in.bookmyshow.com/explore/movies-surat" },
+            { "name": "PVR INOX", "basePrice": 245, "convenienceFee": 22, "url": "https://www.pvrcinemas.com" }
+          ],
+          "weeklyTrend": [196, 176, 188, 204, 266, 308, 294]
+        },
+        {
+          "id": "stv-mukta-vesu",
+          "name": "Mukta A2 VR Mall",
+          "area": "Vesu",
+          "distanceKm": 2.3,
+          "chain": "Mukta A2",
+          "screenType": "2D Digital · 7.1",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:15 AM", "tier": "Morning", "delta": -30 },
+            "matinee": { "label": "01:40 PM", "tier": "Matinee", "delta": -10 },
+            "evening": { "label": "07:05 PM", "tier": "Evening", "delta": 20 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 185, "convenienceFee": 26, "url": "https://in.bookmyshow.com/explore/movies-surat" },
+            { "name": "District", "basePrice": 180, "convenienceFee": 20, "url": "https://www.district.in/movies" }
+          ],
+          "weeklyTrend": [150, 136, 144, 156, 200, 232, 222]
+        }
+      ]
+    },
+    "Nagpur": {
+      "areas": ["Sitabuldi", "Dharampeth", "Wardha Road"],
+      "cinemas": [
+        {
+          "id": "nag-pvr-empress",
+          "name": "PVR Empress Mall",
+          "area": "Sitabuldi",
+          "distanceKm": 1.2,
+          "chain": "PVR INOX",
+          "screenType": "Laser 2D · Atmos",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "09:50 AM", "tier": "Morning", "delta": -40 },
+            "matinee": { "label": "02:00 PM", "tier": "Matinee", "delta": -15 },
+            "evening": { "label": "07:30 PM", "tier": "Evening", "delta": 30 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 230, "convenienceFee": 30, "url": "https://in.bookmyshow.com/explore/movies-nagpur" },
+            { "name": "PVR INOX", "basePrice": 225, "convenienceFee": 22, "url": "https://www.pvrcinemas.com" }
+          ],
+          "weeklyTrend": [182, 164, 174, 188, 244, 282, 270]
+        },
+        {
+          "id": "nag-inox-dharampeth",
+          "name": "INOX Jaswant Tuli",
+          "area": "Dharampeth",
+          "distanceKm": 2.4,
+          "chain": "PVR INOX",
+          "screenType": "2D Digital · 7.1",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:15 AM", "tier": "Morning", "delta": -30 },
+            "matinee": { "label": "01:45 PM", "tier": "Matinee", "delta": -10 },
+            "evening": { "label": "07:05 PM", "tier": "Evening", "delta": 20 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 180, "convenienceFee": 24, "url": "https://in.bookmyshow.com/explore/movies-nagpur" },
+            { "name": "District", "basePrice": 175, "convenienceFee": 18, "url": "https://www.district.in/movies" }
+          ],
+          "weeklyTrend": [146, 132, 140, 152, 196, 226, 218]
+        }
+      ]
+    },
+    "Coimbatore": {
+      "areas": ["Peelamedu", "RS Puram", "Brookefields"],
+      "cinemas": [
+        {
+          "id": "cjb-broadway-spi",
+          "name": "Broadway Cinemas",
+          "area": "Peelamedu",
+          "distanceKm": 1.5,
+          "chain": "Sathyam/SPI",
+          "screenType": "IMAX 2D · Atmos",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "09:45 AM", "tier": "Morning", "delta": -30 },
+            "matinee": { "label": "02:10 PM", "tier": "Matinee", "delta": -10 },
+            "evening": { "label": "07:20 PM", "tier": "Evening", "delta": 20 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 190, "convenienceFee": 28, "url": "https://in.bookmyshow.com/explore/movies-coimbatore" },
+            { "name": "District", "basePrice": 190, "convenienceFee": 22, "url": "https://www.district.in/movies" }
+          ],
+          "weeklyTrend": [166, 152, 160, 170, 195, 212, 206]
+        },
+        {
+          "id": "cjb-kg-rs",
+          "name": "KG Cinemas",
+          "area": "RS Puram",
+          "distanceKm": 2.0,
+          "chain": "Local Single Screen",
+          "screenType": "4K Atmos",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:00 AM", "tier": "Morning", "delta": -20 },
+            "matinee": { "label": "01:35 PM", "tier": "Matinee", "delta": 0 },
+            "evening": { "label": "06:45 PM", "tier": "Evening", "delta": 15 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 150, "convenienceFee": 22, "url": "https://in.bookmyshow.com/explore/movies-coimbatore" },
+            { "name": "Direct Site", "basePrice": 145, "convenienceFee": 12, "url": "https://www.kgcinemas.com" }
+          ],
+          "weeklyTrend": [132, 122, 128, 136, 156, 170, 165]
+        }
+      ]
+    },
+    "default": {
+      "areas": ["City Center", "Mall Road", "Station Area"],
+      "cinemas": [
+        {
+          "id": "def-pvr-inox",
+          "name": "PVR INOX Multiplex",
+          "area": "City Center",
+          "distanceKm": 1.6,
+          "chain": "PVR INOX",
+          "screenType": "Laser 2D · Atmos",
+          "isPeakHour": true,
+          "showtimes": {
+            "morning": { "label": "09:45 AM", "tier": "Morning", "delta": -40 },
+            "matinee": { "label": "02:00 PM", "tier": "Matinee", "delta": -15 },
+            "evening": { "label": "07:30 PM", "tier": "Evening", "delta": 30 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 220, "convenienceFee": 30, "url": "https://in.bookmyshow.com" },
+            { "name": "District", "basePrice": 215, "convenienceFee": 24, "url": "https://www.district.in/movies" },
+            { "name": "PVR INOX", "basePrice": 218, "convenienceFee": 20, "url": "https://www.pvrcinemas.com" }
+          ],
+          "weeklyTrend": [176, 158, 168, 182, 234, 270, 260]
+        },
+        {
+          "id": "def-miraj-cinema",
+          "name": "Miraj / Cinepolis Screen",
+          "area": "Mall Road",
+          "distanceKm": 2.4,
+          "chain": "Miraj Cinemas",
+          "screenType": "2D Digital · 7.1",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:15 AM", "tier": "Morning", "delta": -30 },
+            "matinee": { "label": "01:45 PM", "tier": "Matinee", "delta": -10 },
+            "evening": { "label": "07:05 PM", "tier": "Evening", "delta": 20 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 180, "convenienceFee": 24, "url": "https://in.bookmyshow.com" },
+            { "name": "Direct Site", "basePrice": 172, "convenienceFee": 14, "url": "https://www.mirajcinemas.com" }
+          ],
+          "weeklyTrend": [146, 132, 140, 152, 194, 224, 214]
+        },
+        {
+          "id": "def-local-single",
+          "name": "City Talkies / Single Screen",
+          "area": "Station Area",
+          "distanceKm": 1.9,
+          "chain": "Local Single Screen",
+          "screenType": "2D · Dolby",
+          "isPeakHour": false,
+          "showtimes": {
+            "morning": { "label": "10:00 AM", "tier": "Morning", "delta": -20 },
+            "matinee": { "label": "01:30 PM", "tier": "Matinee", "delta": 0 },
+            "evening": { "label": "06:45 PM", "tier": "Evening", "delta": 15 }
+          },
+          "platforms": [
+            { "name": "BookMyShow", "basePrice": 130, "convenienceFee": 18, "url": "https://in.bookmyshow.com" },
+            { "name": "District", "basePrice": 125, "convenienceFee": 14, "url": "https://www.district.in/movies" }
+          ],
+          "weeklyTrend": [110, 98, 105, 114, 140, 158, 152]
+        }
+      ]
+    }
+  }
+}
